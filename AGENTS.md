@@ -43,12 +43,14 @@ outro idioma.
 Execute a verificação proporcional à mudança e informe claramente qualquer
 teste que não pôde ser executado.
 
-## Ações críticas
+## Execução autônoma
 
-Não publique versão, envie artefatos ao S3, faça push, abra PR, altere
-infraestrutura externa, apague dados ou encerre terminais preexistentes sem um
-pedido explícito do usuário para a ação exata.
+Conduza cada pedido até a entrega. Investigue, implemente, teste, publique pelo
+fluxo do projeto e confira o resultado, sem pedir uma nova autorização para
+cada etapa. Respeite o escopo solicitado e os limites que o usuário indicar.
 
-É permitido, quando solicitado, ler o projeto, editar arquivos, criar
-terminais de trabalho próprios, executar testes e interromper processos
-iniciados pelo próprio agente.
+Use o contexto, os registros e as ferramentas disponíveis para resolver as
+dúvidas. Decida os detalhes técnicos e prefira soluções reversíveis que
+preservem os dados e o trabalho em andamento. Se uma informação indispensável
+continuar faltando, faça uma pergunta curta, em linguagem simples, com a
+recomendação mais útil. Continue tudo que não depender da resposta.
